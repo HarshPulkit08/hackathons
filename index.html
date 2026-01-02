@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Splitter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>💸 Expense Splitter</h1>
+
+    <div class="card">
+      <h2>Create Group</h2>
+      <input type="text" id="groupName" placeholder="Group name" />
+      <button id="createGroupBtn">Create Group</button>
+    </div>
+
+    <div class="card">
+      <h2>Add Member</h2>
+      <input type="text" id="memberName" placeholder="Member name" />
+      <button id="addMemberBtn">Add Member</button>
+    </div>
+
+    <div class="card">
+      <h2>Add Expense</h2>
+      <input type="text" id="desc" placeholder="Description" />
+      <div class="row">
+        <input type="number" id="amount" placeholder="Amount" />
+        <select id="payer">
+          <option value="">Select payer</option>
+        </select>
+      </div>
+      <button id="addExpenseBtn">Add Expense</button>
+    </div>
+
+    <div class="card">
+      <h2>Balances</h2>
+      <button id="calculateBtn">Calculate</button>
+      <div id="balances" class="placeholder">Results will appear here</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
